@@ -2,7 +2,7 @@
 
 **`Dev estudante`**
 
-Me chamo Isac Barbosa dos Santos, tenho 17 anos e sou natural de Florianópolis Santa Catarina.
+Me chamo Isac Barbosa dos Santos, tenho 18 anos e sou natural de Florianópolis Santa Catarina.
 Estou concluindo o ensino médio e cursando Desenvolvimento de Sistemas no SENAI. Sou fascinado por aprender e tecnologia tem se tornado cada vez mais a minha área preferida.
 
 <p align="left">
